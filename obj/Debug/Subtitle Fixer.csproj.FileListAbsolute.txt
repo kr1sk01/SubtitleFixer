@@ -1,0 +1,29 @@
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\bin\Debug\Subtitle Fixer.exe.config
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\bin\Debug\Subtitle Fixer.exe
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\bin\Debug\Subtitle Fixer.pdb
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\obj\Debug\Subtitle_Fixer.Form1.resources
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\obj\Debug\Subtitle_Fixer.Properties.Resources.resources
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\obj\Debug\Subtitle Fixer.csproj.GenerateResource.cache
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\obj\Debug\Subtitle Fixer.csproj.CoreCompileInputs.cache
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\obj\Debug\Subtitle Fixer.exe
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\obj\Debug\Subtitle Fixer.pdb
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\bin\Debug\Subtitle Fixer.exe.manifest
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\bin\Debug\Subtitle Fixer.application
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\obj\Debug\Subtitle Fixer.exe.manifest
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\obj\Debug\Subtitle Fixer.application
+C:\Users\Kr1sk0\source\repos\Subtitle Fixer\Subtitle Fixer\obj\Debug\Subtitle Fixer.csprojAssemblyReference.cache
+C:\Users\Kr1sk0\Desktop\New folder\obj\Debug\Subtitle Fixer.csproj.AssemblyReference.cache
+C:\Users\Kr1sk0\Desktop\New folder\obj\Debug\Subtitle Fixer.csproj.SuggestedBindingRedirects.cache
+C:\Users\Kr1sk0\Desktop\New folder\obj\Debug\Subtitle_Fixer.Form1.resources
+C:\Users\Kr1sk0\Desktop\New folder\obj\Debug\Subtitle_Fixer.Properties.Resources.resources
+C:\Users\Kr1sk0\Desktop\New folder\obj\Debug\Subtitle Fixer.csproj.GenerateResource.cache
+C:\Users\Kr1sk0\Desktop\New folder\obj\Debug\Subtitle Fixer.csproj.CoreCompileInputs.cache
+C:\Users\Kr1sk0\Desktop\New folder\obj\Debug\Subtitle Fixer.exe
+C:\Users\Kr1sk0\Desktop\New folder\obj\Debug\Subtitle Fixer.pdb
+C:\Users\Kr1sk0\Desktop\New folder\bin\Debug\Subtitle Fixer.exe.config
+C:\Users\Kr1sk0\Desktop\New folder\bin\Debug\Subtitle Fixer.exe.manifest
+C:\Users\Kr1sk0\Desktop\New folder\bin\Debug\Subtitle Fixer.application
+C:\Users\Kr1sk0\Desktop\New folder\bin\Debug\Subtitle Fixer.exe
+C:\Users\Kr1sk0\Desktop\New folder\bin\Debug\Subtitle Fixer.pdb
+C:\Users\Kr1sk0\Desktop\New folder\obj\Debug\Subtitle Fixer.exe.manifest
+C:\Users\Kr1sk0\Desktop\New folder\obj\Debug\Subtitle Fixer.application
